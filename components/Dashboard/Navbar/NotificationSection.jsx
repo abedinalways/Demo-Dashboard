@@ -30,7 +30,7 @@ export default function NotificationSection() {
         {
             id: 3,
             title: "Review submitted",
-            message: "Sarah Wilson left a 5-star review",
+            message: "Sarah Wion left a 5-star review",
             time: "3 hours ago",
             type: "review"
         },
